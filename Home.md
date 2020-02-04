@@ -1,6 +1,6 @@
 RanDumBot is being designed as a quick start, all purpose, Twitch bot with full modular functionality. This means commands can easily be added by anyone and modified to the user's needs.
 
-Check the sidebar for more pages about modifying the bot.
+**All docs for adding to/modifying the bot are available in the [docs folder](https://github.com/RanDumSocks/RanDumBot/tree/master/docs) in this repo.**
 
 # Features
 ### RanDumBot Version 0.1.1
